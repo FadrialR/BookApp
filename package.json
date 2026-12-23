@@ -1,0 +1,5 @@
+{
+    "name": "pagebound",
+    "private": "true",
+    "workspace": ["apps/*"]
+}
