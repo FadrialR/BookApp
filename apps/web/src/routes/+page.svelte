@@ -11,5 +11,7 @@
   });
 </script>
 
-<h1>{appName}</h1>
-<p>Status API: {apiStatus}</p>
+<main class="card">
+    <h1>{appName}</h1>
+    <p>Status API: {apiStatus}</p>
+</main>
