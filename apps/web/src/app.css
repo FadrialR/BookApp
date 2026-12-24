@@ -20,7 +20,7 @@
 
 body {
   margin: 0;
-  padding: 2rem;
+  padding: 0rem;
   background: var(--bg);
   color: var(--text);
   font-family: system-ui, sans-serif;
