@@ -23,4 +23,15 @@
   .content {
     padding: 2rem;
   }
+
+  @media (max-width: 48rem) {
+	.shell {
+		grid-template-columns: minmax(0, 1fr);
+		align-content: start;
+	}
+
+	.content {
+		padding: 1rem;
+	}
+  }
 </style>

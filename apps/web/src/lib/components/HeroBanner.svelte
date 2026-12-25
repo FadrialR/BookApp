@@ -69,4 +69,14 @@
     width: 55%;
     height: 100%;
   }
+
+  @media (max-width: 48rem) {
+    h1 {
+      font-size: 2rem;
+    }
+
+    svg {
+      opacity: 0.35;
+    }
+  }
 </style>

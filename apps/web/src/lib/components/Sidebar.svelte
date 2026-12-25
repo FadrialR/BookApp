@@ -46,4 +46,22 @@
     background: var(--accent);
     color: white;
   }
+
+  @media (max-width: 48rem) {
+    aside {
+      padding: 1rem;
+      border-right: none;
+      border-bottom: 1px solid var(--border);
+    }
+
+    nav {
+      flex-direction: row;
+      overflow-x: auto;
+      margin-top: 1rem;
+    }
+
+    a {
+      white-space: nowrap;
+    }
+  }
 </style>
