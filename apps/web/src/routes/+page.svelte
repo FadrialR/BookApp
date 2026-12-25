@@ -2,6 +2,7 @@
   import HeroBanner from '../lib/components/HeroBanner.svelte';
   import LevelCard from '../lib/components/LevelCard.svelte';
   import StreakCard from '../lib/components/StreakCard.svelte';
+  import MyLibrary from '../lib/components/MyLibrary.svelte';
 </script>
 
 <main class="dashboard">
@@ -10,6 +11,7 @@
         <LevelCard xp={240} />
         <StreakCard week={[true, false, true, true, true, true, true]} />
     </div>
+    <MyLibrary />
 </main>
 
 <style>
